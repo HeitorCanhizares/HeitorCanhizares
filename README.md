@@ -1,25 +1,22 @@
-## Heitor Eduardo Avelar Theodoro Canhizares
+# Heitor Canhizares
 
-> *Front-end Developer (React.js, Next.js, TypeScript) | BI & Automation (SAP HANA, Crystal Reports)*
+Desenvolvedor full-stack. Construo sistemas de gestão inteiros, do banco de dados ao relatório impresso.
 
-Front-end Developer with 4+ years of experience bridging corporate Business Intelligence and modern web development.
+Experiência profissional desde 2021 com **React, Next.js e TypeScript**, hoje desenvolvendo sistemas internos integrados ao **SAP Business One/HANA** e mantendo em produção um SaaS multi-tenant próprio.
 
-Front-end: Build complex, responsive interfaces with React.js, Next.js, TypeScript, Redux, TanStack Query, and Tailwind CSS — focused on performance, SEO, and real-time data flows.
+## Projetos em destaque
 
-Data & ERP: Deep expertise in SAP Business One (B1) and SAP HANA, with advanced SQL and managerial reporting via SAP Crystal Reports.
+- **[JusGestio](https://jusgestio.com)** — ERP multi-tenant para escritórios de advocacia: processos (CNJ/DJEN), documentos, agenda, cobrança, videochamada e portal do cliente. Next.js 15, React 19, Prisma, PostgreSQL, BullMQ/pg-boss, Java 21, Docker, Cloudflare. Deploy contínuo a cada push na master.
+- **Crystal Studio + crystal-mcp** — editor de relatórios `.rpt` do SAP Crystal Reports em Rust/Tauri/C#/.NET e servidor MCP para inspecionar e alterar relatórios com IA sem expor credenciais de banco.
+- **SAP Hub** — portal interno sobre SAP B1/HANA: tabelas, gráficos, mapa e exportação, com auditoria e permissões por bitmask. React 19, TanStack, Fastify.
+- **[Ecossistema próprio](https://docs.heitorcanhizares.net)** — homelab documentado: Gitea com CI próprio, Docker, Cloudflare Tunnel/Workers/R2, monitoramento e backups criptografados.
 
-Automation: Created advanced Excel tools (VBA, matrix formulas) and KPI dashboards that directly improved purchasing-department efficiency.
+Portfólio completo: [heitorcanhizares.net](https://heitorcanhizares.net) · LinkedIn: [linkedin.com/in/heitorcanhizares](https://www.linkedin.com/in/heitorcanhizares)
 
-Side projects: Self-hosted Next.js applications on a home server with Docker, PostgreSQL, and Cloudflare Tunnel.
+## Stack
 
-Open to remote front-end or hybrid dev/BI roles. Let's connect!
+**Front-end:** React 19 · Next.js · TypeScript · TanStack Query/Router/Table · Redux · Tailwind CSS
+**Back-end e dados:** Node.js · Fastify · Prisma · PostgreSQL · SAP HANA · Redis/BullMQ · Rust · C#/.NET · Java · Go
+**Infra:** Docker · Cloudflare · CI/CD (GitHub/Gitea Actions) · Linux
 
----
-
-### Stack
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,postgres,js,php,css,html,nextjs,react,tailwind,bootstrap,redux,vite,astro,nodejs,mysql,sqlite,prisma,docker,linux,vercel,cloudflare,github,git,vscode&perline=12" /></a>
-
-### Connect
-
-<p><a href="https://heitorcanhizares.net" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=aboutdotme&logoColor=white" alt="Portfolio" /></a>&nbsp;<a href="https://linkedin.com/in/heitorcanhizares" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:heitorcanhizares@gmail.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a></p>
+Aberto a oportunidades remotas e a relocação para Curitiba ou Maringá, PR.
